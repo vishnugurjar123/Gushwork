@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A responsive web page with sticky header and interactive image carousel">
+    <title>Gushwork Design - Modern Web Experience</title>
+    <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+    <!-- Sticky Header - Hidden until scroll -->
+    <header class="sticky-header" id="stickyHeader">
+        <div class="sticky-header-content">
+            <div class="logo">Gushwork</div>
+            <nav class="sticky-nav">
+                <a href="#hero" class="nav-link">Home</a>
+                <a href="#carousel" class="nav-link">Gallery</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Navigation Bar -->
+    <nav class="main-navbar">
+        <div class="navbar-container">
+            <div class="logo">Gushwork</div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#carousel" class="nav-link">Gallery</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Discover Digital Excellence</h1>
+            <p class="hero-subtitle">Experience modern design with cutting-edge interactivity</p>
+            <button class="cta-button">Explore Now</button>
+        </div>
+        <div class="hero-background"></div>
+    </section>
+
+    <!-- Image Carousel Section -->
+    <section class="carousel-section" id="carousel">
+        <div class="section-container">
+            <h2 class="section-title">Our Portfolio</h2>
+            <p class="section-subtitle">Hover over images to see detailed previews</p>
+
+            <div class="carousel-wrapper">
+                <div class="carousel-track" id="carouselTrack">
+                    <!-- Carousel Items -->
+                    <div class="carousel-item">
+                        <div class="carousel-image-wrapper">
+                            <img 
+                                src="assest/UXUi.jpg"
+                                alt="Portfolio Item 1"
+                                class="carousel-img"
+                            >
+                            <div class="carousel-zoom-preview" id="zoomPreview1">
+                                <img 
+                                    src="assest/SEO.jpg"
+                                    alt="Portfolio Item 1 Zoomed"
+                                    class="zoom-img"
+                                >
+                            </div>
+                        </div>
+                        <h3 class="carousel-title">Project Alpha</h3>
+                        <p class="carousel-description">Modern web design with interactive elements</p>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="carousel-image-wrapper">
+                            <img 
+                                src="assest/MobileApp.jpg"
+                                alt="Portfolio Item 2"
+                                class="carousel-img"
+                            >
+                            <div class="carousel-zoom-preview" id="zoomPreview2">
+                                <img 
+                                    src="assest/laptop.jpg"
+                                    alt="Portfolio Item 2 Zoomed"
+                                    class="zoom-img"
+                                >
+                            </div>
+                        </div>
+                        <h3 class="carousel-title">Project Beta</h3>
+                        <p class="carousel-description">Responsive design across all devices</p>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="carousel-image-wrapper">
+                            <img 
+                                src="assest/DigitalMarket.jpg"
+                                alt="Portfolio Item 3"
+                                class="carousel-img"
+                            >
+                            <div class="carousel-zoom-preview" id="zoomPreview3">
+                                <img 
+                                    src="assest/DigitalMarket.jpg"
+                                    alt="Portfolio Item 3 Zoomed"
+                                    class="zoom-img"
+                                >
+                            </div>
+                        </div>
+                        <h3 class="carousel-title">Project Gamma</h3>
+                        <p class="carousel-description">Advanced animations and transitions</p>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="carousel-image-wrapper">
+                            <img 
+                                src="assest/cyberSecurity.jpg"
+                                alt="Portfolio Item 4"
+                                class="carousel-img"
+                            >
+                            <div class="carousel-zoom-preview" id="zoomPreview4">
+                                <img 
+                                    src="assest/colleges-and-universities.jpg"
+                                    alt="Portfolio Item 4 Zoomed"
+                                    class="zoom-img"
+                                >
+                            </div>
+                        </div>
+                        <h3 class="carousel-title">Project Delta</h3>
+                        <p class="carousel-description">Performance optimized experiences</p>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="carousel-image-wrapper">
+                            <img 
+                                src="assest/WebDeveloper.jpg"
+                                alt="Portfolio Item 5"
+                                class="carousel-img"
+                            >
+                            <div class="carousel-zoom-preview" id="zoomPreview5">
+                                <img 
+                                    src="assest/CloudComputing.jpg"
+                                    alt="Portfolio Item 5 Zoomed"
+                                    class="zoom-img"
+                                >
+                            </div>
+                        </div>
+                        <h3 class="carousel-title">Project Epsilon</h3>
+                        <p class="carousel-description">Seamless user experiences</p>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="carousel-image-wrapper">
+                            <img 
+                                src="assest/Creative.jpg"
+                                alt="Sample Image from Assets"
+                                class="carousel-img"
+                            >
+                        </div>
+                        <h3 class="carousel-title">Sample Project</h3>
+                        <p class="carousel-description">Description for the sample project image</p>
+                    </div>
+                </div>
+
+                <!-- Carousel Controls -->
+                <button class="carousel-btn prev-btn" id="prevBtn" aria-label="Previous slide">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                <button class="carousel-btn next-btn" id="nextBtn" aria-label="Next slide">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Carousel Indicators -->
+            <div class="carousel-indicators" id="indicators"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="section-container">
+            <h2 class="section-title">Why Choose Us</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Responsive Design</h3>
+                    <p>Works perfectly on all devices and screen sizes</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>High Performance</h3>
+                    <p>Optimized for speed and seamless interactions</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">♿</div>
+                    <h3>Accessibility</h3>
+                    <p>Designed with WCAG standards in mind</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Modern Design</h3>
+                    <p>Contemporary aesthetics with timeless appeal</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <footer class="footer" id="contact">
+        <div class="section-container">
+            <h2 class="section-title">Get In Touch</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required aria-label="Name">
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required aria-label="Email">
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Your Message" rows="5" required aria-label="Message"></textarea>
+                </div>
+                <button type="submit" class="cta-button">Send Message</button>
+            </form>
+            <div class="footer-content">
+                <p>&copy; 2026 Gushwork Design. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
